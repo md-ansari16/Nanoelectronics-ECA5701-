@@ -1,3 +1,0 @@
-Experiment: MOSFET Scaling Analysis and Subthreshold Swing Calculation using NanoHub
-
-Add your simulation code here.

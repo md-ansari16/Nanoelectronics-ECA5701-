@@ -1,3 +1,0 @@
-Experiment: Simulation of Tunneling Magnetoresistance by Varying Barrier Height using NanoHub
-
-Add your output results here.

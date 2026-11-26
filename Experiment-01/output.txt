@@ -1,3 +1,0 @@
-Experiment: Simulation of Scattering and Absorption of Multi-Layer Sphere and Core-Shell Nanoparticles using Mie-Plot
-
-Add your output results here.

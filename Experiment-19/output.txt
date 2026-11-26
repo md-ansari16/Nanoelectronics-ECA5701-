@@ -1,3 +1,0 @@
-Experiment: Rietveld Refinement and Lattice Parameter and Carrier Concentration Determination using FullProf
-
-Add your output results here.

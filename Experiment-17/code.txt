@@ -1,3 +1,0 @@
-Experiment: Kronig-Penney Model and Band Structure Analysis using NanoHub
-
-Add your simulation code here.

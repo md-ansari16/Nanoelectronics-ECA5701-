@@ -1,3 +1,0 @@
-Experiment: Simulation and Comparative Analysis of GAA-FET and Vertical MOSFET Characteristics Using nanoHUB
-
-Add your output results here.
